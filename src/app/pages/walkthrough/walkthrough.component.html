@@ -1,1 +1,32 @@
-<p>walkthrough works!</p>
+
+<section class="h-screen py-10" >
+
+   <div class="w-[90%]  container flex flex-col items-center justify-center m-auto">
+
+     <div class="logo flex items-center justify-center gap-[10px] mb-[20px]">
+            <img src="assets/images/expresso.png" alt="Logo" class="w-[35px] h-[35px]">
+            <h1 class="font-bold text-xl">KUPA</h1>
+     </div>
+
+    <div class="detail flex flex-col items-center justify-center gap-[20px] mb-[20px]">
+        <div class="image">
+            <img [src]="imageUrl" class="w-[80%] m-auto animate-fade-in" alt="walkthrough">
+        </div>
+        <div class="text w-full text-center" >
+            <h1 class="text-2xl font-bold w-[70%] m-auto">
+                {{info.heading}}
+            </h1>
+
+            <p class="text-slate-400">{{info.description}}</p>
+        </div>
+    </div>
+
+    <div class="buttons w-full">
+        <button (click)="changeData()" class="w-full h-[35px] bg-emerald-800 text-white rounded-[5px] transition hover:shadow font-bold">{{buttonText}}</button>
+
+        <button class="w-full h-[35px] bg-emerald-50 font-bold rounded-[5px] transition mt-[8px] text-emerald-800 hover:shadow">Signin</button>
+    </div>
+
+   </div>
+
+</section>
